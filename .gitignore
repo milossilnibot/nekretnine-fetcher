@@ -1,0 +1,14 @@
+# Binaries
+nekretnine-fetcher
+*.exe
+*.out
+
+# Data files
+*.html
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
